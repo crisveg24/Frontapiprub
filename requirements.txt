@@ -1,0 +1,14 @@
+# Web Framework
+streamlit==1.39.0
+
+# HTTP Client
+requests==2.32.3
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# JWT Handling
+pyjwt==2.9.0
+
+# Logging
+colorlog==6.9.0
